@@ -10,6 +10,6 @@
 * [[سند منتشر شده توسط دکتر صدارت]]
 
 # نقد ها در مورد سند منشور ایران
-* [نقد مختصر و مفید کاربر ورز یکم در تویتر](https://github.com/theirancharter/The_Iran_Charter/discussions)
+* [نقد مختصر و مفید کاربر ورز یکم در تویتر](https://github.com/theirancharter/The_Iran_Charter/discussions/3)
 
 </div>
