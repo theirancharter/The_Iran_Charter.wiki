@@ -42,6 +42,6 @@ https://twitter.com/TheIranCharter/status/1582340206426206208?s=20&t=55gLs1tSmOx
 
 ➖➖➖➖➖➖➖➖➖➖➖
 
-This has been translated by Borzou Dargahi
+This has been translated by Borzou Dargahi:
 
 https://twitter.com/borzou/status/1582370623640457218
