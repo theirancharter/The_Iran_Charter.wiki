@@ -2,7 +2,7 @@
 
 After receiving input and critiques, the Tehran activists and intellectuals behind the "Charter of Iran" have issued an updated draft published here and encouraged people to share it https://twitter.com/TheIranCharter/status/1582363947520622592 
 
-Rough translation follows
+Rough translation follows:
 
 ➖➖➖➖➖➖➖➖➖➖➖
 
