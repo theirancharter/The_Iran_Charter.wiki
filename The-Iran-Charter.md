@@ -1,7 +1,7 @@
 
 "Woman, life, freedom (2nd edition)"
 
-After receiving input and critiques, the Tehran activists and intellectuals behind the "Charter of Iran" have issued an updated draft published here and encouraged people to share it https://twitter.com/MahsaAmini40/status/1582363947520622592 
+After receiving input and critiques, the Tehran activists and intellectuals behind the "Charter of Iran" have issued an updated draft published here and encouraged people to share it https://twitter.com/TheIranCharter/status/1582363947520622592 
 
 Rough translation follows
 
@@ -39,7 +39,7 @@ END
 
 "Iran charter" says is not affiliated with any "domestic or foreign party, front or organization and only reflects the opinions of those who agree with it. Most of the charter activists are inside the country and welcome any criticism and opinion." 
 
-https://twitter.com/MahsaAmini40/status/1582340206426206208?s=20&t=55gLs1tSmOxrzlz9XOFgtg
+https://twitter.com/TheIranCharter/status/1582340206426206208?s=20&t=55gLs1tSmOxrzlz9XOFgtg
 
 ➖➖➖➖➖➖➖➖➖➖➖
 
