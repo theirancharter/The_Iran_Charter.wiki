@@ -1,4 +1,3 @@
-
 "Woman, life, freedom (2nd edition)"
 
 After receiving input and critiques, the Tehran activists and intellectuals behind the "Charter of Iran" have issued an updated draft published here and encouraged people to share it https://twitter.com/TheIranCharter/status/1582363947520622592 
@@ -43,3 +42,6 @@ https://twitter.com/TheIranCharter/status/1582340206426206208?s=20&t=55gLs1tSmOx
 
 ➖➖➖➖➖➖➖➖➖➖➖
 
+This has been translated by Borzou Dargahi
+
+https://twitter.com/borzou/status/1582370623640457218
