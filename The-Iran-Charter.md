@@ -18,12 +18,12 @@ The Iran Charter (منشور ایران) [(@TheIranCharter)](https://twitter.com
 2- Our republic is founded on holding a referendum. The first question is on "the dissolution of the Islamic Republic," and the second question is "the establishment of a republic or a kingdom."
 
 
-3- Our aim is to provide equal opportunities, civil liberties, and welfare needs for all citizens. Iran is common property of all Iranians regardless of gender, language, ethnicity, sexual orientation, religion, &amp; class; Govt obliged to eliminate all forms of discrimination 4/
+3- Our aim is to provide equal opportunities, civil liberties, and welfare needs for all citizens. Iran is common property of all Iranians regardless of gender, language, ethnicity, sexual orientation, religion, &amp; class; Govt obliged to eliminate all forms of discrimination
 
 
 4-Our priority is to protect women's rights. Legal equality and improving the social role of women is the main focus of rewriting laws and regulations. 
 
-5-Our red line is the territorial integrity of the country. Administration of the affairs of each village, neighborhood, city, and province is responsibility of the person and the elected council of that region; Protection of natural and cultural heritage is a national duty 6/
+5-Our red line is the territorial integrity of the country. Administration of the affairs of each village, neighborhood, city, and province is responsibility of the person and the elected council of that region; Protection of natural and cultural heritage is a national duty
 
 6-Our method is peace and endurance. The right of "legitimate defense" against violent repression is reserved for members of the nation.
 
