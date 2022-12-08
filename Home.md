@@ -6,6 +6,7 @@
 
 # متن منشور ایران
 * [[منشور ایران]]
+* [[The Iran Charter]]
 * [فایل PDF آخرین نسخه منشور ایران](https://github.com/theirancharter/The_Iran_Charter/blob/main/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86.pdf)
 * [تصویر آخرین نسخه منشور ایران](https://raw.githubusercontent.com/theirancharter/The_Iran_Charter/main/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%A7%DB%8C%D8%B1%D8%A7%D9%86.jpg)
 
